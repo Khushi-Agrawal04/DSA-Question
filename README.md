@@ -1,4 +1,4 @@
-# 🚀 DSA Practice – Java
+# 🚀 DSA Practice - JAVA
 
 This repository contains my Data Structures and Algorithms (DSA) practice solutions using **Java**. I am solving problems from LeetCode to strengthen my problem-solving skills, improve logical thinking, and prepare for technical interviews.
 
