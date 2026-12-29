@@ -23,17 +23,24 @@ This repository contains my Data Structures and Algorithms (DSA) practice soluti
 | 5 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Boyer-Moore Voting Algorithm | O(n) | O(1) |
 | 6 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Kadane's Algorithm | O(n) | O(1) |
 | 7 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Dutch National Flag Algorithm (Three Pointers) | O(n) | O(1) |
+| 8 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | Two Pointers | O(n) | O(1) |
 
-*Complexities represent the standard optimal approaches. For Pow(x, n), O(1) space assumes an iterative implementation.*
+### String Problems
+
+| No. | Problem Name | Difficulty | Approach | Time Complexity | Space Complexity |
+|---|---|---|---|---|---|
+| 9 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Character Frequency Counting | O(n) | O(1)* |
+
+*Complexities represent standard optimal approaches. For Pow(x, n), O(1) space assumes an iterative implementation. For Valid Anagram, O(1) auxiliary space assumes a fixed-size character frequency array (e.g., 26 lowercase English letters).*
 
 ## 📊 Progress Tracker
 
 | Metric | Count |
 |---|---:|
-| Total Problems Solved | 7 |
-| Easy | 4 |
+| Total Problems Solved | 9 |
+| Easy | 5 |
 | Medium | 3 |
-| Hard | 0 |
+| Hard | 1 |
 
 ## 🛠️ Technologies Used
 
